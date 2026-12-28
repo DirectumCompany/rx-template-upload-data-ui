@@ -32,9 +32,11 @@
   "IsolatedAssemblyName": "GD.UploadDataSolution.Isolated",
   "IsolatedNamespace": "GD.UploadDataSolution.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "GD",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "GD.UploadDataSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "GD.UploadDataSolution.Server",
   "ServerNamespace": "GD.UploadDataSolution.Server",
   "SharedAssemblyName": "GD.UploadDataSolution.Shared",
@@ -45,7 +47,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",

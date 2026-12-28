@@ -15,14 +15,14 @@
   ],
   "IconResourcesKeys": [],
   "Overridden": [
-    "PublicConstants",
-    "PublicStructures",
-    "ExportFormats",
     "DefaultExportFormat",
-    "DisplayName",
     "Description",
+    "DisplayName",
+    "ExportFormats",
     "HandledEvents",
-    "Parameters"
+    "Parameters",
+    "PublicConstants",
+    "PublicStructures"
   ],
   "Parameters": [
     {
